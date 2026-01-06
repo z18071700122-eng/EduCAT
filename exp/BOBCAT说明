@@ -1,0 +1,14 @@
+# 1. 运行你现有的数据预处理
+python data_preprocessing.py
+
+# 2. 转换为 BOBCAT 训练格式（新增脚本）
+python convert_to_bobcat_format.py \--data_dir data/processed \--output_dir data/bobcat \--dataset_name exam
+
+# 3. 训练 CDM 模型（你现有的）
+python train_models.py --models irt mirt
+
+# 4. 训练 BOBCAT 策略网络（新增脚本）
+python train_bobcat_policy.py \--dataset exam \--data_dir data/bobcat \--model_dir models \--n_question <你的题目数> \--n_query 20
+
+# 5. 运行 CAT 实验（修改配置启用 BOBCAT）
+python run_cat_experiment.py

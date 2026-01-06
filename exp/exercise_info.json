@@ -1,0 +1,3531 @@
+[
+  {
+    "exer_id": 1,
+    "exer_name": "（1）、（2）、（3）三个二极管的正、反向特性如下所示，从单向导电性来评价，你认为哪一个二极管最好？（1）加0.6V正向电压时的电流：1mA；加10V反向电压时的电流：1µA（2）加0.6V正向电压时的电流：5mA；加10V反向电压时的电流：0.1µA（3）加0.6V正向电压时的电流：10mA；加10V反向电压时的电流：1mA\nA: (1) B: (2) C: (3)",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 5
+  },
+  {
+    "exer_id": 2,
+    "exer_name": "（1）、（2）、（3）三个二极管的正、反向特性如下所示，从单向导电性来评价，你认为哪一个二极管最差？（1）加0.6V正向电压时的电流：1mA；加10V反向电压时的电流：1µA（2）加0.6V正向电压时的电流：5mA；加10V反向电压时的电流：0.1µA（3）加0.6V正向电压时的电流：10mA；加10V反向电压时的电流：1mA\nA: (1) B: (2) C: (3)",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 5
+  },
+  {
+    "exer_id": 3,
+    "exer_name": "晶体三极管的三个工作区域及温度对其特性的影响（1）晶体管有饱和、放大、截止三个工作区。\ntrue false",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 4,
+    "exer_name": "晶体三极管的三个工作区域及温度对其特性的影响（2）锗管比硅管的特性受温度的影响小。\ntrue false",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 5,
+    "exer_name": "选择正确答案填入空内：（1）随着温度升高，晶体管的电流放大系数β____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 6,
+    "exer_name": "（1）随着温度升高，穿透电流ICEO____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 7,
+    "exer_name": "（1）随着温度升高，在IB不变的情况下b-e结电压流UBE____。\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 8,
+    "exer_name": "（2）随着温度升高，晶体管的正向输入特性曲线将______，\nA: 上移 B: 下移 C: 左移 D: 右移 E: 增大 F: 减小 G: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 9,
+    "exer_name": "（2）随着温度升高，晶体管的输出特性曲线将_______，\nA: 上移 B: 下移 C: 左移 D: 右移 E: 增大 F: 减小 G: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 10,
+    "exer_name": "（2）随着温度升高，晶体管的输出特性曲线的间隔将______。\nA: 上移 B: 下移 C: 左移 D: 右移 E: 增大 F: 减小 G: 不变",
+    "knowledge_code": [
+      17,
+      21
+    ],
+    "topic": "晶体管特性,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 11,
+    "exer_name": "直接耦合放大电路只能放大直流信号\nA: 错 B: 对",
+    "knowledge_code": [
+      25
+    ],
+    "topic": "直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 12,
+    "exer_name": "（1）放大缓慢变化的直流信号，可以选择_____；\nA: 直接耦合放大电路 B: 阻容耦合放大电路",
+    "knowledge_code": [
+      15,
+      25
+    ],
+    "topic": "放大电路,直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 13,
+    "exer_name": "放大正弦波信号，可以选择_____。\nA: 直接耦合放大电路 B: 阻容耦合放大电路",
+    "knowledge_code": [
+      15,
+      25
+    ],
+    "topic": "放大电路,直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 14,
+    "exer_name": "图解法用于失真分析如下图所示基本共射放大电路中，判断下列说法是否正确，对者选“YES”错者选“NO”。（1）截止失真产生于输入回路。\ntrue false",
+    "knowledge_code": [
+      11,
+      6
+    ],
+    "topic": "图解法,共射放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 15,
+    "exer_name": "图解法用于失真分析如下图所示基本共射放大电路中，判断下列说法是否正确，对者选“YES”错者选“NO”。（2）饱和失真产生于输出回路。\ntrue false",
+    "knowledge_code": [
+      11,
+      6
+    ],
+    "topic": "图解法,共射放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 16,
+    "exer_name": "图解法用于失真分析如下图所示基本共射放大电路中，判断下列说法是否正确，对者选“YES”错者选“NO”。（3）增大VBB可消除截止失真。\ntrue false",
+    "knowledge_code": [
+      11,
+      6
+    ],
+    "topic": "图解法,共射放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 17,
+    "exer_name": "图解法用于失真分析如下图所示基本共射放大电路中，判断下列说法是否正确，对者选“YES”错者选“NO”。（4）增大RC 可消除饱和失真。\ntrue false",
+    "knowledge_code": [
+      11,
+      6
+    ],
+    "topic": "图解法,共射放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 18,
+    "exer_name": "图解法用于失真分析如下图所示基本共射放大电路中，判断下列说法是否正确，对者选“YES”错者选“NO”。\ntrue false",
+    "knowledge_code": [
+      11,
+      6
+    ],
+    "topic": "图解法,共射放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 19,
+    "exer_name": "基本共射放大电路的组成：选择正确答案填入空内（1）已知下图所示各电路中所有电容对交流信号均视为短路，能够放大正弦交流信号的有[填空1]",
+    "knowledge_code": [
+      6
+    ],
+    "topic": "共射放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 20,
+    "exer_name": "5、放大电路的分析方法—图解法：放大电路及晶体管输出特性如图所示，已知VCC＝12V，Rb＝600kΩ，Rc＝RL=3kΩ。选择正确答案填入空内。（1）从输出特性可得β≈[填空1]。静态电流IBQ≈[填空2]μA，静态电流ICQ≈[填空3]mA ，静态管压降UCEQ≈[填空4]V。A. 2B. 6C. 10D. 20E.80F.100",
+    "knowledge_code": [
+      15,
+      11
+    ],
+    "topic": "放大电路,图解法",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 21,
+    "exer_name": "2）该电路的Uom≈_____V。\nA: 2.1 B: 3 C: 4.2 D: 6",
+    "knowledge_code": [
+      15,
+      11
+    ],
+    "topic": "放大电路,图解法",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 22,
+    "exer_name": "（3）若增大当增大Rb至1.2MΩ，则容易出现[填空1]失真，若增大Rc至10kΩ，则容易出现[填空2]失真。",
+    "knowledge_code": [
+      15,
+      11
+    ],
+    "topic": "放大电路,图解法",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 23,
+    "exer_name": "（3）晶体管的管压降${U_{CE}}$增大到一定程度会被击穿。\nA: No B: Yes",
+    "knowledge_code": [
+      17
+    ],
+    "topic": "晶体管特性",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 24,
+    "exer_name": "（4）使晶体管失去电流放大能力的信号频率为特征频率${f_T}$。\nA: No B: Yes",
+    "knowledge_code": [
+      17
+    ],
+    "topic": "晶体管特性",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 25,
+    "exer_name": "放大电路中静态对动态的影响判断下列说法是否正确，对者选“YES”错者选“NO”。（1）晶体管的输入电阻rbe是一个动态电阻，所以它与静态工作点无关。\ntrue false",
+    "knowledge_code": [
+      15,
+      39,
+      33
+    ],
+    "topic": "放大电路,静态工作点,输入电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 26,
+    "exer_name": "（2）放大电路的电压放大倍数是指输出电压与输入电压之间的变化量之比，因此它与静态工作点无关。\ntrue false",
+    "knowledge_code": [
+      19,
+      15,
+      39
+    ],
+    "topic": "电压放大倍数,放大电路,静态工作点",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 27,
+    "exer_name": "（3）静态工作点不仅决定了放大电路是否工作在放大区，还会影响到电路的动态参数特性，因此选择合适的静态工作点非常重要。\ntrue false",
+    "knowledge_code": [
+      15,
+      39
+    ],
+    "topic": "放大电路,静态工作点",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 28,
+    "exer_name": "接上题，电压放大倍数将_____，\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      19,
+      15
+    ],
+    "topic": "电压放大倍数,放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 29,
+    "exer_name": "接4题，输入电阻Ri将_____，\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      15,
+      33
+    ],
+    "topic": "放大电路,输入电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 30,
+    "exer_name": "接4题，输出电阻Ro将_____；\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      15,
+      34
+    ],
+    "topic": "放大电路,输出电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 31,
+    "exer_name": "接4题，输入电阻将_____，\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      15,
+      33
+    ],
+    "topic": "放大电路,输入电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 32,
+    "exer_name": "接4题，输出电阻Ro将_____；\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      15,
+      34
+    ],
+    "topic": "放大电路,输出电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 33,
+    "exer_name": "接4题，电压放大倍数将_____，\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      19,
+      15
+    ],
+    "topic": "电压放大倍数,放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 34,
+    "exer_name": "典型的静态工作点稳定电路的分析放大电路如下图所示，设电容的容量足够大。判断下列说法是否正确，对者选“YES”错者选“NO”。（1）当Re增大时，ICQ减小，\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 35,
+    "exer_name": "接1题，减小\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 36,
+    "exer_name": "接1题，Ri减小。\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 37,
+    "exer_name": "接1题，因为有Ce的旁路作用，所以Re变化对无影响。\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 38,
+    "exer_name": "接1题，当Rb2增大时，减小，\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 39,
+    "exer_name": "接1题，减小\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 40,
+    "exer_name": "接1题，Ri减小\ntrue false",
+    "knowledge_code": [
+      26,
+      39
+    ],
+    "topic": "稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 41,
+    "exer_name": "选择正确答案填入空内：分压式工作点稳定电路对静态参数_____具有稳定作用。\nA: IBQ B: ICQ C: UCEQ D: UBEQ",
+    "knowledge_code": [
+      26
+    ],
+    "topic": "稳定电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 42,
+    "exer_name": "（3）$h$参数等效模型可以用于求解直接耦合放大电路的电压放大倍数，（    ）\nA: Yes B: No",
+    "knowledge_code": [
+      39,
+      21
+    ],
+    "topic": "静态工作点,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 43,
+    "exer_name": "也可用于求解静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      39,
+      21
+    ],
+    "topic": "静态工作点,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 44,
+    "exer_name": "基本共射放大电路的动态分析判断下列说法是否正确，对者选“YES”错者选“NO”。（1）在共射放大电路中，当负载电阻 $R_L$减小时，电压放大倍数下降，\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      21
+    ],
+    "topic": "共射放大电路,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 45,
+    "exer_name": "输出电阻也减小。\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      34,
+      21
+    ],
+    "topic": "共射放大电路,输出电阻,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 46,
+    "exer_name": "（2）基本共射放大电路的输入电阻与负载无关。\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      33,
+      21
+    ],
+    "topic": "共射放大电路,输入电阻,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 47,
+    "exer_name": "（3）基本共射放大电路的输入电阻与信号源内阻无关。\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      21
+    ],
+    "topic": "共射放大电路,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 48,
+    "exer_name": "（4）放大电路的输出电阻和负载电阻无关。\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      34,
+      21
+    ],
+    "topic": "共射放大电路,输出电阻,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 49,
+    "exer_name": "下图所示电路中，已知VCC＝12V，Rb＝600kΩ， Rc=RL＝3kΩ；晶体管的β≈100，rbe≈1kΩ。当输入信号有效值为10mV、频率为1kHz正弦信号时，估算输出电压有效值为_____\nA: 0.5V B: 1.5V C: 2.5V D: 3.5V",
+    "knowledge_code": [
+      6,
+      21
+    ],
+    "topic": "共射放大电路,电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 50,
+    "exer_name": "学会选用合适的方法来分析电路判断下列说法是否正确，对者选“YES”错者选“NO”。（1）利用交流等效电路和图解法都能求解电路的静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      3,
+      39,
+      21
+    ],
+    "topic": "交流等效电路,静态工作点,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 51,
+    "exer_name": "（3）利用交流等效电路法可以求解电路的电压放大倍数、输入电阻和输出电阻。\nA: Yes B: No",
+    "knowledge_code": [
+      3,
+      21
+    ],
+    "topic": "交流等效电路,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 52,
+    "exer_name": "静态工作点的稳定判断下列说法是否正确，对者选“YES”错者选“NO”。（1）温度升高，在输出特性曲线上静态工作点会沿着直流负载线上移。\nA: Yes B: No",
+    "knowledge_code": [
+      39,
+      21
+    ],
+    "topic": "静态工作点,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 53,
+    "exer_name": "（3）在典型静态工作点稳定电路中，$R_e$的阻值越大，负反馈越强，$Q$点越稳定，因此$R_e$的阻值越大越好。\nA: Yes B: No",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 54,
+    "exer_name": "接3题\nA: 15 B: 10 C: 7.9 D: 5 E: 0.5",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 55,
+    "exer_name": "接3题\nA: 15 B: 10 C: 7.9 D: 5 E: 0.5",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 56,
+    "exer_name": "接3题\nA: 15 B: 10 C: 7.9 D: 5 E: 0.5",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 57,
+    "exer_name": "接3题\nA: 15 B: 10 C: 7.9 D: 5 E: 0.5",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 58,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 59,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 60,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 61,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 62,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 63,
+    "exer_name": "接12题\nA: 增大 B: 减小 C: 基本不变 D: 因不能正常放大而无意义",
+    "knowledge_code": [
+      30,
+      26,
+      39
+    ],
+    "topic": "负反馈,稳定电路,静态工作点",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 64,
+    "exer_name": "已知图示三个放大电路中的晶体管参数完全相同，静态电流ICQ也都调整得相同，各电容都足够大，对交流信号可视为短路。试问在三个电路中，电压放大倍数最大的是____，\nA B C",
+    "knowledge_code": [
+      19
+    ],
+    "topic": "电压放大倍数",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 65,
+    "exer_name": "接19题，最小的是____；\nA B C",
+    "knowledge_code": [
+      19
+    ],
+    "topic": "电压放大倍数",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 66,
+    "exer_name": "共集放大电路电压放大倍数小于1，所以不能实现功率放大。\ntrue false",
+    "knowledge_code": [
+      8
+    ],
+    "topic": "共集放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 67,
+    "exer_name": "基本共集放大电路的输入电阻和负载无关。\ntrue false",
+    "knowledge_code": [
+      8
+    ],
+    "topic": "共集放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 68,
+    "exer_name": "共集放大电路常用于多级放大电路的输入级和输出级，主要是由于其输入电阻大、输出电阻小的特点。\ntrue false",
+    "knowledge_code": [
+      8
+    ],
+    "topic": "共集放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 69,
+    "exer_name": "共集放大电路中，集电极是输入回路和输出回路的公共端。\ntrue false",
+    "knowledge_code": [
+      8
+    ],
+    "topic": "共集放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 70,
+    "exer_name": "当下图所示电路中晶体管的β从100提高到120（其它参数不变），电路的电压放大倍数将_____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      19
+    ],
+    "topic": "电压放大倍数",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 71,
+    "exer_name": "当下图所示电路中晶体管的β从100提高到120（其它参数不变），输入电阻将____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      15,
+      33
+    ],
+    "topic": "放大电路,输入电阻",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 72,
+    "exer_name": "当下图所示电路中晶体管的β从100提高到120（其它参数不变），输出电阻将____。\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      15,
+      34
+    ],
+    "topic": "放大电路,输出电阻",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 73,
+    "exer_name": "已知在上题所示电路中晶体管β≈100，估算该电路的电压放大倍数约为____\nA: 0.1 B: 1 C: 100 D: 200",
+    "knowledge_code": [
+      19,
+      15
+    ],
+    "topic": "电压放大倍数,放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 74,
+    "exer_name": "已知在上题所示电路中晶体管β≈100，输入电阻约为____\nA: 1kΩ B: 2kΩ C: 100kΩ D: 200kΩ",
+    "knowledge_code": [
+      15,
+      33
+    ],
+    "topic": "放大电路,输入电阻",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 75,
+    "exer_name": "共射、共集、共基放大电路都具有信号的功率放大能力。\ntrue false",
+    "knowledge_code": [
+      4,
+      24
+    ],
+    "topic": "共基放大电路,电路基本接法",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 76,
+    "exer_name": "判断晶体管基本放大电路是哪种接法主要看晶体管的哪个极接地。\ntrue false",
+    "knowledge_code": [
+      4,
+      24
+    ],
+    "topic": "共基放大电路,电路基本接法",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 77,
+    "exer_name": "在共射、共集、共基放大电路中，输入电阻最大的是_____；\nA: 共射接法 B: 共集接法 C: 共基接法",
+    "knowledge_code": [
+      4,
+      24,
+      33
+    ],
+    "topic": "共基放大电路,电路基本接法,输入电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 78,
+    "exer_name": "在共射、共集、共基放大电路中，输入电阻最小的是____，\nA: 共射接法 B: 共集接法 C: 共基接法",
+    "knowledge_code": [
+      4,
+      24,
+      33
+    ],
+    "topic": "共基放大电路,电路基本接法,输入电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 79,
+    "exer_name": "在共射、共集、共基放大电路中，输出电阻最小的是____，\nA: 共射接法 B: 共集接法 C: 共基接法",
+    "knowledge_code": [
+      4,
+      24,
+      34
+    ],
+    "topic": "共基放大电路,电路基本接法,输出电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 80,
+    "exer_name": "（1）在共射、共集、共基放大电路中，电压放大倍数最小的是____，\nA: 共射接法 B: 共集接法 C: 共基接法",
+    "knowledge_code": [
+      19,
+      4,
+      24
+    ],
+    "topic": "电压放大倍数,共基放大电路,电路基本接法",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 81,
+    "exer_name": "在共射、共集、共基放大电路中，电流放大能力最小的是____。\nA: 共射接法 B: 共集接法 C: 共基接法",
+    "knowledge_code": [
+      4,
+      24
+    ],
+    "topic": "共基放大电路,电路基本接法",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 82,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望电路有电流跟随特性，可选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 83,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望带负载能力强，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 84,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望从信号源索取电流小，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 85,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望既能放大电压，又能放大电流，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 86,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望高频特性好，应选用____。\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 87,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望电路有电压跟随特性，可选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 88,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望电路有电流跟随特性，可选用____\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 89,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望带负载能力强，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 90,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望从信号源索取电流小，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 91,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望既能放大电压，又能放大电流，应选用____；\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 92,
+    "exer_name": "在共射、共基、共集三种基本放大电路中，希望高频特性好，应选用____。\nA: 共射组态 B: 共集组态 C: 共基组态",
+    "knowledge_code": [
+      5
+    ],
+    "topic": "共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 93,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）基本共基放大电路的电流放大倍数小于1，\nA: Yes B: No",
+    "knowledge_code": [
+      4
+    ],
+    "topic": "共基放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 94,
+    "exer_name": "所以不能实现功率放大。\nA: Yes B: No",
+    "knowledge_code": [
+      4
+    ],
+    "topic": "共基放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 95,
+    "exer_name": "（2）基本共基放大电路中，基极是输入输出回路公共的接地端。\nA: Yes B: No",
+    "knowledge_code": [
+      4
+    ],
+    "topic": "共基放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 96,
+    "exer_name": "（3）基本共基放大电路中，三极管的发射结正偏，集电结反偏，电路才能工作在放大区。\nA: Yes B: No",
+    "knowledge_code": [
+      4
+    ],
+    "topic": "共基放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 97,
+    "exer_name": "已上图所示电路中晶体管的β ＝100，rbe ＝1kΩ，估算该电路电压放大倍数约为_________。\nA: 1 B: 10 C: 100",
+    "knowledge_code": [
+      19,
+      5
+    ],
+    "topic": "电压放大倍数,共基电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 98,
+    "exer_name": "输入电阻约为____。- 未答复\nA: 10Ω B: 1kΩ C: 100kΩ",
+    "knowledge_code": [
+      5,
+      33
+    ],
+    "topic": "共基电路,输入电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 99,
+    "exer_name": "共基放大电路如上图所示，电路中各电容的容抗可忽略不计。输入电阻的表达式是_________；\nA B C D E F",
+    "knowledge_code": [
+      4,
+      33
+    ],
+    "topic": "共基放大电路,输入电阻",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 100,
+    "exer_name": "场效应管-N沟道结型场效应管的结构及工作原理判断下列说法是否正确，对者选“YES”错者选“NO”。（1）N沟道结型场效应管的漏极和源极互换使用，特性变化不大。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 101,
+    "exer_name": "（2）场效应管工作在恒流区的条件是$u_{rm {GS}}$大于  $U_{rm {GS}(off)}$并且  $u_{rm {GD}}$小于  $U_{rm {GS}(off)}$\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 102,
+    "exer_name": "（3）结型场效应管的$u_{rm {GS}}$可以控制导电沟道的宽度。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 103,
+    "exer_name": "（4）N沟道结型场效应管工作在恒流区时要求$u_{rm {GS}}$＞0。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 104,
+    "exer_name": "选择正确答案填入空内：N沟道结型场效应管工作在可变电阻区的条件是______。\nA: $u_{rm {GS}}$大于$U_{rm {GS}(off)}$并且$u_{rm {GD}}$小于$U_{rm {GS}(off)}$ B: $u_{rm {GS}}$大于$U_{rm {GS}(off)}$并且$u_{rm {GD}}$大于$U_{rm {GS}(off)}$ C: $u_{rm {GS}}$小于$U_{rm {GS}(off)}$并且$u_{rm {GD}}$大于$U_{rm {GS}(off)}$ D: $u_{rm {GS}}$小于$U_{rm {GS}(off)}$并且$u_{rm {GD}}$小于$U_{rm {GS}(off)}$",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 105,
+    "exer_name": "N沟道结型场效应管的特性判断下列说法是否正确，对者选“YES”错者选“NO”。（1）N沟道结型场效应管输出特性的预夹断轨迹由  $u_{rm {GD}}$= $U_{rm {GS}(off)}$  的点组成。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 106,
+    "exer_name": "（2）当$u_{rm {GS}}$小于$U_{rm {GS}(off)}$  时，N沟道结型场效应管工作在夹断区（截止区）。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 107,
+    "exer_name": "（3）当N沟道结型场效应管工作在可变电阻区时，$i_D$几乎仅决定于$u_{rm {GS}}$。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 108,
+    "exer_name": "（4）场效应管的输出特性曲线是指当$u_{rm {GS}}$为常量时，$i_D$与$u_{rm {DS}}$之间的函数关系特性曲线。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      21
+    ],
+    "topic": "n沟道结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 109,
+    "exer_name": "N沟道绝缘栅型增强型场效应管判断下列说法是否正确，对者选“YES”错者选“NO”。（1）当$u_{rm {GS}}$增大到$u_{rm {GS}(th)}$时，N沟道增强型MOS管形成导电沟道。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 110,
+    "exer_name": "（2）当$u_{rm {GD}}$＝$u_{rm {GS}(th)}$时，增强型NMOS管导电沟道出现预夹断。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 111,
+    "exer_name": "（3）增强型MOS管在$u_{rm {GS}}$＞0、$u_{rm {GS}}$ ＜0、 $u_{rm {GS}}$ ＝0时均可导通。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 112,
+    "exer_name": "（4）增强型MOS管与结型场效应管的g-s间等效电阻大的原因相同。\nA: Yes B: No",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 113,
+    "exer_name": "选择正确答案填入空内：N沟道增强型MOS管工作在恒流区的条件是______。\nA: $u_{rm {GS}}$大于$U_{rm {GS}(th)}$并且$u_{rm {GD}}$大于$U_{rm {GS}(th)}$ B: $u_{rm {GS}}$小于$U_{rm {GS}(th)}$并且$u_{rm {GD}}$大于$U_{rm {GS}(th)}$ C: $u_{rm {GS}}$大于$U_{rm {GS}(th)}$并且$u_{rm {GD}}$小于$U_{rm {GS}(th)}$ D: $u_{rm {GS}}$小于$U_{rm {GS}(th)}$并且$u_{rm {GD}}$小于$U_{rm {GS}(th)}$",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 114,
+    "exer_name": "（2）耗尽型MOS管与结型场效应管相同，$u_{rm {GS}}$=0时都可能工作在恒流区。\nA: Yes B: No",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 115,
+    "exer_name": "（3）$u_{rm {GS}}$=0时，耗尽型 MOS管就存在导电沟道。\nA: Yes B: No",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 116,
+    "exer_name": "（4）耗尽型MOS管在$u_{rm {GS}}$＞0、$u_{rm {GS}}$＜0、$u_{rm {GS}}$＝0时均可工作在恒流区。\nA: Yes B: No",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 117,
+    "exer_name": "选择正确答案填入空内： 使N沟道耗尽型MOS管导电沟道被夹断的条件是_____。\nA: $u_{rm {GS}}$大于$U_{rm {GS}(th)}$ B: $u_{rm {GS}}$小于$U_{rm {GS}(th)}$ C: $u_{rm {GS}}$大于$U_{rm {GS}(off)}$ D: $u_{rm {GS}}$小于$U_{rm {GS}(off)}$",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 118,
+    "exer_name": "场效应管的分类判断下列说法是否正确，对者选“YES”错者选“NO”。（1）结型场效应管在$u_{rm {GS}}$=0时不存在导电沟道；\nA: Yes B: No",
+    "knowledge_code": [
+      27
+    ],
+    "topic": "结型场效应管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 119,
+    "exer_name": "增强型MOS管在$u_{rm {GS}}$=0时不存在导电沟道；\nA: Yes B: No",
+    "knowledge_code": [
+      12,
+      21
+    ],
+    "topic": "增强型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 120,
+    "exer_name": "耗尽型MOS管在$u_{rm {GS}}$=0时不存在导电沟道；\nA: Yes B: No",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 121,
+    "exer_name": "（2）结型场效应管只有当g-s反偏时，g-s间等效电阻才很大；\nA: Yes B: No",
+    "knowledge_code": [
+      27,
+      21
+    ],
+    "topic": "结型场效应管,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 122,
+    "exer_name": "耗尽型MOS管g-s间等效电阻与g-s所加电压的极性无关。\nA: Yes B: No",
+    "knowledge_code": [
+      1,
+      21
+    ],
+    "topic": "N沟道耗尽型,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 123,
+    "exer_name": "uGS=0时可工作在恒流区的场效应管有______，\nA: N沟道结型场效应管 B: P沟道结型场效应管 C: N沟道增强型MOS管 D: P沟道增强型MOS管 E: N沟道耗尽型MOS管 F: P沟道耗尽型MOS管",
+    "knowledge_code": [
+      1,
+      27,
+      21
+    ],
+    "topic": "N沟道耗尽型,结型场效应管,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 124,
+    "exer_name": "只有uGS＞0才可能工作在恒流区的场效应管有______，\nA: N沟道结型场效应管 B: P沟道结型场效应管 C: N沟道增强型MOS管 D: P沟道增强型MOS管 E: N沟道耗尽型MOS管 F: P沟道耗尽型MOS管",
+    "knowledge_code": [
+      2,
+      12,
+      21
+    ],
+    "topic": "n沟道结型场效应管,增强型,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 125,
+    "exer_name": "在上图所示放大电路，当β增大时，电压放大倍数______，\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      19,
+      21
+    ],
+    "topic": "电压放大倍数,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 126,
+    "exer_name": "接1题，输入电阻______，\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      33,
+      21
+    ],
+    "topic": "输入电阻,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 127,
+    "exer_name": "接1题，输出电阻______。\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      34,
+      21
+    ],
+    "topic": "输出电阻,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 128,
+    "exer_name": "接1题，当Us不变，断开RL，Uo 将____。\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 129,
+    "exer_name": "接5题\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 130,
+    "exer_name": "接5题，\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 131,
+    "exer_name": "接5题\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 132,
+    "exer_name": "接5题\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 133,
+    "exer_name": "在下图所示放大电路中，分析某一参数变化时，静态电压UCEQ的变化情况。\nA: 增大 B: 减小 C: 基本不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 134,
+    "exer_name": "接11题\nA: 增大 B: 减小 C: 基本不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 135,
+    "exer_name": "接11题\nA: 增大 B: 减小 C: 基本不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 136,
+    "exer_name": "接11题\nA: 增大 B: 减小 C: 基本不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 137,
+    "exer_name": "接11题\nA: 增大 B: 减小 C: 基本不变 D: 不可知",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 138,
+    "exer_name": "指出符合下列性能特点的电路各有哪些？电压放大倍数绝对值能够大于1的电路有____；\nA B C D",
+    "knowledge_code": [
+      19,
+      21
+    ],
+    "topic": "电压放大倍数,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 139,
+    "exer_name": "输入电阻最大的电路是____；\nA B C D",
+    "knowledge_code": [
+      33,
+      21
+    ],
+    "topic": "输入电阻,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 140,
+    "exer_name": "输出电阻Ro将____\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      34,
+      21
+    ],
+    "topic": "输出电阻,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 141,
+    "exer_name": "在下图所示电路中的电容均足够大，对交流信号可视为短路。如果Cb发生开路，A˙u将____，\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 142,
+    "exer_name": "在下图所示电路中的电容均足够大，对交流信号可视为短路。输入电阻Ri将____，\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      33,
+      21
+    ],
+    "topic": "输入电阻,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 143,
+    "exer_name": "Ro将____\nA: 增大 B: 减小 C: 不变 D: 不可知",
+    "knowledge_code": [
+      34,
+      21
+    ],
+    "topic": "输出电阻,电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 144,
+    "exer_name": "接上题，\nA: 3V B: 1.5V C: 1V D: 10mV",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 145,
+    "exer_name": "（1）如下图所示，两级放大电路的电压放大倍数为空载时第一级电路的电压放大倍数；\ntrue false",
+    "knowledge_code": [
+      19,
+      13
+    ],
+    "topic": "电压放大倍数,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 146,
+    "exer_name": "接1题，为带载时第二级电路的电压放大倍数。\ntrue false",
+    "knowledge_code": [
+      19,
+      13
+    ],
+    "topic": "电压放大倍数,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 147,
+    "exer_name": "接1题，多级放大电路的输入电阻和信号源内阻无关。\ntrue false",
+    "knowledge_code": [
+      13,
+      33
+    ],
+    "topic": "多级放大电路,输入电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 148,
+    "exer_name": "接1题，多级放大电路的输出电阻和信号源内阻无关。\ntrue false",
+    "knowledge_code": [
+      13,
+      34
+    ],
+    "topic": "多级放大电路,输出电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 149,
+    "exer_name": "接1题，多级放大电路的输出波形失真一定是因为最后一级放大电路的静态工作点不合适。\ntrue false",
+    "knowledge_code": [
+      13,
+      39
+    ],
+    "topic": "多级放大电路,静态工作点",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 150,
+    "exer_name": "如果信号源是内阻为1MΩ的电压源，则多级放大电路的输入级应采用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路 D: 共源放大电路 E: 共漏放大电路",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 151,
+    "exer_name": "如果负载在1kΩ~5kΩ变化时，要求有较稳定的输出电压，则多级放大电路的输出级宜采用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路 D: 共源放大电路 E: 共漏放大电路",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 152,
+    "exer_name": "设计一个三级放大电路，要求从信号源索取的电流尽可能小，带负载能力强，电压放大倍数数值大。输入级选用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路",
+    "knowledge_code": [
+      8,
+      13
+    ],
+    "topic": "共集放大电路,多级放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 153,
+    "exer_name": "（1）设计一个三级放大电路，要求从信号源索取的电流尽可能小，带负载能力强，电压放大倍数数值大。中间级选用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路",
+    "knowledge_code": [
+      6,
+      13
+    ],
+    "topic": "共射放大电路,多级放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 154,
+    "exer_name": "（1）设计一个三级放大电路，要求从信号源索取的电流尽可能小，带负载能力强，电压放大倍数数值大。输出级选用_____。\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路",
+    "knowledge_code": [
+      8,
+      13
+    ],
+    "topic": "共集放大电路,多级放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 155,
+    "exer_name": "设计一个三级放大电路，要求输入电阻大于1MΩ，输出电阻小于100Ω，电压放大倍数数值大于1000。输入级选用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路 D: 共源放大电路 E: 共漏放大电路",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 156,
+    "exer_name": "设计一个三级放大电路，要求输入电阻大于1MΩ，输出电阻小于100Ω，电压放大倍数数值大于1000。中间级选用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路 D: 共源放大电路 E: 共漏放大电路",
+    "knowledge_code": [
+      6,
+      13
+    ],
+    "topic": "共射放大电路,多级放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 157,
+    "exer_name": "设计一个三级放大电路，要求输入电阻大于1MΩ，输出电阻小于100Ω，电压放大倍数数值大于1000。输出级选用_____；\nA: 共射放大电路 B: 共基放大电路 C: 共集放大电路 D: 共源放大电路 E: 共漏放大电路",
+    "knowledge_code": [
+      8,
+      13
+    ],
+    "topic": "共集放大电路,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 158,
+    "exer_name": "耗尽型MOS管只能采用分压式偏置电路设置静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 159,
+    "exer_name": "场效应管放大电路静态工作点的设置方法判断下列说法是否正确，对者选“YES”错者选“NO”。（1）结型场效应管可以采用自给偏压电路设置静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      13,
+      27
+    ],
+    "topic": "多级放大电路,结型场效应管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 160,
+    "exer_name": "增强型MOS管可以采用自给偏压电路设置静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 161,
+    "exer_name": "增强型MOS管可以采用分压式偏置电路设置静态工作点。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 162,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）场效应管的交流等效模型中，输入端等效电阻 $r_{rm {gs}}$近似为无穷大；\nA: Yes B: No",
+    "knowledge_code": [
+      13,
+      27
+    ],
+    "topic": "多级放大电路,结型场效应管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 163,
+    "exer_name": "输出端等效为电流控制的电流源。\nA: Yes B: No",
+    "knowledge_code": [
+      13,
+      27
+    ],
+    "topic": "多级放大电路,结型场效应管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 164,
+    "exer_name": "场效应管的 $g_{rm m}$可根据漏极电流 $i_{rm D}$的表达式或转移特性求得。\nA: Yes B: No",
+    "knowledge_code": [
+      13,
+      27
+    ],
+    "topic": "多级放大电路,结型场效应管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 165,
+    "exer_name": "在放大管输出回路静态电流相同的情况下，共源放大电路的电压放大能力比共射放大电路强。\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      13
+    ],
+    "topic": "共射放大电路,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 166,
+    "exer_name": "一般情况下，共源放大电路的输入电阻_____共射放大电路的输入电阻。\nA: 大于 B: 约等于 C: 约等于",
+    "knowledge_code": [
+      6,
+      13
+    ],
+    "topic": "共射放大电路,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 167,
+    "exer_name": "增大共源放大电路电压放大倍数数值的方法是_____。\nA B C D",
+    "knowledge_code": [
+      19,
+      13
+    ],
+    "topic": "电压放大倍数,多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 168,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）为了增大电流放大系数，可以采用复合管。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 169,
+    "exer_name": "双端输入单端输出差分放大电路的共模抑制比高于双端输入双端输出差分放大电路。\ntrue false",
+    "knowledge_code": [
+      7,
+      21
+    ],
+    "topic": "共模抑制比,电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 170,
+    "exer_name": "设下图所示电路中T1、T2特性理想对称，且 β＝100，UBEQ＝0.7V，rbe＝2kΩ。1）静态时，流过Re的电流约为_____mA；\nA: 0.6 B: 0.3 C: 0.2 D: 0.1",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 171,
+    "exer_name": "接3题，ICQ1 ＝ICQ2 ≈_____mA；\nA: 0.6 B: 0.3 C: 0.2 D: 0.1",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 172,
+    "exer_name": "接3题，2）差模电压放大倍数Aud≈_____；\nA: 476 B: 318 C: 159 D: -159 E: -318 F: -476",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 173,
+    "exer_name": "接5题，当uI1＝1mV，uI2＝-1mV时，输出信号uO≈_____mV；\nA: 476 B: 318 C: 159 D: -159 E: -318 F: -476",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 174,
+    "exer_name": "判断下图所示电路能否正常放大_____。\nA: a能b也能 B: a不能b也不能 C: a能b不能 D: a不能b能",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 175,
+    "exer_name": "差分放大电路如下图所示。试选择正确答案填空。(1) 若负载电阻RL一端接地，要求输出信号电压uO与输入信号电压uI同相位，则RL另一端应接在_____；\nA: C1 B: C2",
+    "knowledge_code": [
+      14,
+      21
+    ],
+    "topic": "差分放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 176,
+    "exer_name": "接2题，要求uO与uI反相位，则RL另一端应接在_____。\nA: C1 B: C2",
+    "knowledge_code": [
+      14,
+      21
+    ],
+    "topic": "差分放大电路,电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 177,
+    "exer_name": "某差分放大电路的实验电路如下图所示，试选择正确答案填空。1) 静态时，要使UO＝0，应调整_____元件参数；\nA: Rc B: Rb C: Rw D: Re3 E: Rb3",
+    "knowledge_code": [
+      14,
+      21
+    ],
+    "topic": "差分放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 178,
+    "exer_name": "接7题，(2) 设RW滑动端在中点。若开关S从2转换至1，静态工作点不变，则实测的差模电压放大倍数|Aud|将_____；\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 179,
+    "exer_name": "接上题，若开关S又从1转换至2，静态工作点不变，则实测的共模电压放大倍数|Auc|将_____。\nA: 增大 B: 减小 C: 基本不变",
+    "knowledge_code": [
+      21
+    ],
+    "topic": "电子科学与技术",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 180,
+    "exer_name": "4、设上图所示差分放大电路中的VT1、VT2特性相同，且UBE＝0.6V。VT1、VT2的集电极静态电流为[填空1]mA，静态电位为[填空2]V；uI＝10mV时，差模输入电压为[填空3]mV，共模输入电压为[填空4]mV。A．0.5B．1 C． 2D．3 E．5 F． 9.45 G． 10",
+    "knowledge_code": [
+      14,
+      21
+    ],
+    "topic": "差分放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 181,
+    "exer_name": "5、差分放大电路如上图所示。设电路元件参数变化所引起的静态工作点改变不会使放大管出现截止或饱和现象。若Re增大，则静态工作电流IC2[填空1]，差模电压放大倍数|Aud|[填空2]，共模电压放大倍数|Auc|[填空3]；若Rc增大，则静态工作电流IC2[填空4]，差模电压放大倍数|Aud|[填空5]共模电压放大倍数|Auc|[填空6]。A．增大B．减小C．基本不变",
+    "knowledge_code": [
+      14,
+      21
+    ],
+    "topic": "差分放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 182,
+    "exer_name": "集成运放的结构特点、电路组成及其电压传输特性判断下列说法是否正确，对者选“YES”错者选“NO”。（1）运放的输入失调电压$U_{rm {IO}}$是两输入端电位之差。\nA: Yes B: No",
+    "knowledge_code": [
+      35
+    ],
+    "topic": "集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 183,
+    "exer_name": "（2）运放的输入失调电流$I_{rm {IO}}$是静态时两输入端电流之差的绝对值。\nA: Yes B: No",
+    "knowledge_code": [
+      35
+    ],
+    "topic": "集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 184,
+    "exer_name": "（3）运放的共模抑制比${K_{{rm{CMR}}}} = left| {frac{{{A_{rm{d}}}}}{{{A_{rm{c}}}}}} right|$。\nA: Yes B: No",
+    "knowledge_code": [
+      35,
+      7
+    ],
+    "topic": "集成运放,共模抑制比",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 185,
+    "exer_name": "（4）有源负载可以增大放大电路的输出电流。\nA: Yes B: No",
+    "knowledge_code": [
+      35,
+      35
+    ],
+    "topic": "集成运放,集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 186,
+    "exer_name": "（5）在输入信号作用时，偏置电路改变了各放大管的动态电流。\nA: Yes B: No",
+    "knowledge_code": [
+      35
+    ],
+    "topic": "集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 187,
+    "exer_name": "（1）集成放大电路采用直接耦合方式的原因是_____\nA: 便于设计 B: 放大交流信号 C: 不易制作大容量电容",
+    "knowledge_code": [
+      35
+    ],
+    "topic": "集成运放",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 188,
+    "exer_name": "（2）选用差分放大电路的原因是_____。\nA: 克服温漂 B: 提高输入电阻 C: 稳定放入倍数",
+    "knowledge_code": [
+      14,
+      35
+    ],
+    "topic": "差分放大电路,集成运放",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 189,
+    "exer_name": "（3）为增大电压放大倍数，集成运放的中间级多采用_____。\nA: 共射放大电路 B: 共集放大电路 C: 共基放大电路",
+    "knowledge_code": [
+      19,
+      35
+    ],
+    "topic": "电压放大倍数,集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 190,
+    "exer_name": "零点漂移现象及差分放大电路的组成判断下列说法是否正确，对者选“YES”错者选“NO”。（1）输入电压为零而输出电压不为零的现象称为零点漂移现象。\nA: Yes B: No",
+    "knowledge_code": [
+      38
+    ],
+    "topic": "零点漂移",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 191,
+    "exer_name": "（2）共模信号都是直流信号，差模信号都是交流信号。\nA: Yes B: No",
+    "knowledge_code": [
+      38
+    ],
+    "topic": "零点漂移",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 192,
+    "exer_name": "（3）差分放大电路对共模信号和差模信号的交流等效电路不一样。\nA: Yes B: No",
+    "knowledge_code": [
+      38
+    ],
+    "topic": "零点漂移",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 193,
+    "exer_name": "（4）差分放大电路稳定静态工作点的原理和抑制共模信号的原理一样。\nA: Yes B: No",
+    "knowledge_code": [
+      38,
+      14
+    ],
+    "topic": "零点漂移,差分放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 194,
+    "exer_name": "直接耦合放大电路存在零点漂移的原因是_____。\nA: 电阻阻值有误差 B: 晶体管参数的分散性 C: 晶体管参数受温度影响 D: 电源电压不稳定",
+    "knowledge_code": [
+      38,
+      25
+    ],
+    "topic": "零点漂移,直接耦合放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 195,
+    "exer_name": "差分放大电路中的差模输入信号是两个输入端信号_____，\nA: 之差 B: 之和 C: 比值 D: 平均值",
+    "knowledge_code": [
+      38,
+      14
+    ],
+    "topic": "零点漂移,差分放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 196,
+    "exer_name": "差分放大电路中的共模输入信号是两个输入端信号的_____。\nA: 之差 B: 之和 C: 比值 D: 平均值",
+    "knowledge_code": [
+      38,
+      14
+    ],
+    "topic": "零点漂移,差分放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 197,
+    "exer_name": "接上题，增大共模抑制比的措施有_____。\nA: 增大Re B: 增大Rc C: 增大Rb D: 将Re换成恒流源",
+    "knowledge_code": [
+      14,
+      7
+    ],
+    "topic": "差分放大电路,共模抑制比",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 198,
+    "exer_name": "设下图所示电路中T1、T2特性理想对称，且 β＝100，UBEQ＝0.7V，rbe＝2.5kΩ，电源电压 UCC＝UEE＝15V，电阻Re＝15k Ω，Rc＝10kΩ。（1）静态时，流过Re的电流约为_____mA；\nA: 0.5 B: 0.7 C: 1 D: 1.4",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 199,
+    "exer_name": "接9题，ICQ1 ≈_____mA；\nA: 0.5 B: 0.7 C: 1 D: 1.4",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 200,
+    "exer_name": "接9题，（2）差模电压放大倍数Aud=_____；\nA: 800 B: 400 C: 200 D: -200 E: -400 F: -800",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 201,
+    "exer_name": "接9题，当uI1＝1mV，uI2＝-1mV时，输出信号uO≈_____mV；\nA: 800 B: 400 C: 200 D: -200 E: -400 F: -800",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 202,
+    "exer_name": "接9题，当uI1＝uI2＝10mV时，uO≈＿＿mV；\nA: 5 B: 0 C: -5 D: -10",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 203,
+    "exer_name": "2）差模电压放大倍数等于_____之比，\nA: 输出电压与输入电压 B: 输出差模电压与输入差模电压 C: 输出共模电压与输入共模电压",
+    "knowledge_code": [
+      19,
+      14
+    ],
+    "topic": "电压放大倍数,差分放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 204,
+    "exer_name": "接8题，共模电压放大倍数等于_____之比。\nA: 输出电压与输入电压 B: 输出差模电压与输入差模电压 C: 输出共模电压与输入共模电压",
+    "knowledge_code": [
+      19,
+      14
+    ],
+    "topic": "电压放大倍数,差分放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 205,
+    "exer_name": "（3）共模抑制比等于_____之比。\nA: 差模输入电压与共模输入电压 B: 输出信号电压中差模分量与共模分量 C: 差模电压放大倍数绝对值与共模电压放大倍数绝对值",
+    "knowledge_code": [
+      14,
+      7
+    ],
+    "topic": "差分放大电路,共模抑制比",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 206,
+    "exer_name": "（2）具有恒流源的差分放大电路中，恒流源的动态等效电阻为无穷大，代替$R_{rm e}$可提高差分放大电路的共模抑制比。\nA: Yes B: No",
+    "knowledge_code": [
+      15,
+      14,
+      7
+    ],
+    "topic": "放大电路,差分放大电路,共模抑制比",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 207,
+    "exer_name": "（3）带有理想电流源的差分放大电路，在单端输出时，可使共模电压放大倍数近似为零。\nA: Yes B: No",
+    "knowledge_code": [
+      19,
+      15,
+      14
+    ],
+    "topic": "电压放大倍数,放大电路,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 208,
+    "exer_name": "（1）差分放大电路利用恒流源代替$R_{rm e}$是为了_____。\nA: 提高差模电压放大能力 B: 提高共模电压放大能力 C: 提高共模抑制比",
+    "knowledge_code": [
+      14,
+      7
+    ],
+    "topic": "差分放大电路,共模抑制比",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 209,
+    "exer_name": "（2）具有理想电流源的四种接法差分放大电路，其共模抑制比_____。\nA: 均为无穷大 B: 均为无穷小 C: 不相同",
+    "knowledge_code": [
+      14,
+      7
+    ],
+    "topic": "差分放大电路,共模抑制比",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 210,
+    "exer_name": "（2）差分放大电路中，调零电位器 $R_{rm w}$的数值对其差模电压放大倍数无影响。.\nA: Yes B: No",
+    "knowledge_code": [
+      19,
+      14
+    ],
+    "topic": "电压放大倍数,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 211,
+    "exer_name": "（3）差分放大电路中，采用场效应管代替晶体管可提高输入电阻。\nA: Yes B: No",
+    "knowledge_code": [
+      14,
+      33
+    ],
+    "topic": "差分放大电路,输入电阻",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 212,
+    "exer_name": "接上题，单端输出时共模电压放大倍数 |Auc1|（或|Auc2| ）_____；\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 213,
+    "exer_name": "接6题，Rc1=Rc2=Rc增大，则|Aud| _____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 214,
+    "exer_name": "接上题，单端输出时共模电压放大倍数|Auc1|（或|Auc2| ）_____；\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 215,
+    "exer_name": "接6题，Rb1=Rb2=Rb增大，则单端输出时，|Aud| _____，\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 216,
+    "exer_name": "接上题，|Auc1|（或|Auc2| ）_____。\nA: 增大 B: 减小 C: 不变",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 217,
+    "exer_name": "在上图所示镜像电流源电路中，VT1、VT2特性相同且β足够大，R2是电流源的负载电路的等效电阻。现欲使电流源IC2减小，试判断下列方案的正确性。（1）增大R2的阻值。\ntrue false",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 218,
+    "exer_name": "接上题，（2）增大R1的阻值。\ntrue false",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 219,
+    "exer_name": "接1题，（3）减小VCC的值。\ntrue false",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 220,
+    "exer_name": "下图所示中三个电流源电路的基准电流大小相同，VT1、VT2性能参数完全对称，试比较图示电路的性能后，填空：引入直流负反馈的电路是[填空1]；输出电流最小的电路是[填空2]；I0与IREF最接近的电路是[填空3]。",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 221,
+    "exer_name": "上图中，T3，T4构成电流源电路，为差分放大电路提供静态工作点。\ntrue false",
+    "knowledge_code": [
+      22,
+      14
+    ],
+    "topic": "电流源电路,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 222,
+    "exer_name": "差分放大电路如下图所示，填空：（1）T1管的发射极静态电流为_____。\nA: I B: 0.5I C: 2I",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 223,
+    "exer_name": "设下图所示电路中的VT1与VT2，VT3与VT4，VT5与VT6的特性参数分别相同。（1）VT1与VT2为放大电路的主放大器。\ntrue false",
+    "knowledge_code": [
+      15,
+      36
+    ],
+    "topic": "放大电路,集成运放原理",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 224,
+    "exer_name": "接1题，（2）VT3与VT4构成镜像电流源为输入级提供静态工作点。\ntrue false",
+    "knowledge_code": [
+      39,
+      36
+    ],
+    "topic": "静态工作点,集成运放原理",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 225,
+    "exer_name": "接1题，（3）VT5、VT6构成电流源电路，为VT1、VT2的有源负载，主要目的为了提高输入级的放大倍数。\ntrue false",
+    "knowledge_code": [
+      22,
+      36
+    ],
+    "topic": "电流源电路,集成运放原理",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 226,
+    "exer_name": "接1题，（4）VT7为VT8的有源负载。\ntrue false",
+    "knowledge_code": [
+      36
+    ],
+    "topic": "集成运放原理",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 227,
+    "exer_name": "集成运放电路如下图所示。（1）图中VD1,VD2为输入端保护电路。\ntrue false",
+    "knowledge_code": [
+      36
+    ],
+    "topic": "集成运放原理",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 228,
+    "exer_name": "接1题，（2）图中VD1,VD2为输出端保护电路。\ntrue false",
+    "knowledge_code": [
+      36
+    ],
+    "topic": "集成运放原理",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 229,
+    "exer_name": "接1题，（3）图中VD1,VD2可防止集成运放的供电电源极性接反。\ntrue false",
+    "knowledge_code": [
+      36
+    ],
+    "topic": "集成运放原理",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 230,
+    "exer_name": "保护电路如上图所示，防止差模输入过大的电路是[填空1]；防止共模输入过大的电路是[填空2]；防止集成运放的供电电源极性接反的电路是[填空3] ；限制输出电压幅值的电路是 [填空4]。",
+    "knowledge_code": [
+      36,
+      21
+    ],
+    "topic": "集成运放原理,电子科学与技术",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 231,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）MOS管多路电流源，可通过设计不同MOS管的沟道尺寸，实现不同的多路电流输出。\nA: Yes B: No",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 232,
+    "exer_name": "（2）多集电极电流源电路，可通过设计不同晶体管的集电结面积，实现不同的多路电流输出。\nA: Yes B: No",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 233,
+    "exer_name": "由三个集电极PNP型管组成的电流源电路如下图所示。设各个集电结的结面积相同， β值也相同。则下列关系式中正确的是[填空1]。",
+    "knowledge_code": [
+      22
+    ],
+    "topic": "电流源电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 234,
+    "exer_name": "使用准互补输出级主要为了增加输出级的电压放大倍数。\nA: Yes B: No",
+    "knowledge_code": [
+      19
+    ],
+    "topic": "电压放大倍数",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 235,
+    "exer_name": "输入级多采用差分放大电路；\nA: Yes B: No",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 236,
+    "exer_name": "中间级多为共射放大电路；\nA: Yes B: No",
+    "knowledge_code": [
+      6
+    ],
+    "topic": "共射放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 237,
+    "exer_name": "电路如下图所示。（1）第一级电路是[填空1]差分放大电路。A.双端输入双端输出 B.双端输入单端输出 C.单端输入双端输出 D.单端输入单端输出",
+    "knowledge_code": [
+      14
+    ],
+    "topic": "差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 238,
+    "exer_name": "集成运放的主要性能指标 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）运放的输入失调电压$U_{rm {IO}}$是两输入端电位之差。\nA: Yes B: No",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 239,
+    "exer_name": "（2）运放的输入失调电流$I_{rm {IO}}$是两输入端电流之差的绝对值。\nA: Yes B: No",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 240,
+    "exer_name": "（3）运放的共模抑制比${K_{{rm{CMR}}}} = left| {frac{{{A_{rm{d}}}}}{{{A_{rm{c}}}}}} right|$。\nA: Yes B: No",
+    "knowledge_code": [
+      37,
+      7
+    ],
+    "topic": "集成运放电路,共模抑制比",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 241,
+    "exer_name": "（4）有源负载可以增大放大电路的输出电流。\nA: Yes B: No",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 242,
+    "exer_name": "（5）输入信号作用下，偏置电路改变了各放大管的动态电流。\nA: Yes B: No",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 243,
+    "exer_name": "（1）集成运放电路采用直接耦合方式是因为_____。\nA: 可获得很大的放大倍数 B: 可使温漂小 C: 集成工艺难于制造大容量电容",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 244,
+    "exer_name": "（2）通用型集成运放适用于放大_____。\nA: 高频信号 B: 低频信号 C: 任何频率信号",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 245,
+    "exer_name": "（3）集成运放的输入级采用差分放大电路是因为可以_____\nA: 减小温漂 B: 增大放大倍数 C: 提高输入电阻",
+    "knowledge_code": [
+      37,
+      14
+    ],
+    "topic": "集成运放电路,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 246,
+    "exer_name": "（4）为增大电压放大倍数，集成运放的中间级多采用_____。\nA: 共射放大电路 B: 共集放大电路 C: 共基放大电路",
+    "knowledge_code": [
+      37,
+      6
+    ],
+    "topic": "集成运放电路,共射放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 247,
+    "exer_name": "根据下列要求，将应优先考虑使用的集成运放填入空内。已知现有集成运致的类型是：A.通用型 B.高阻型 C.高速型 D.低功耗型 E.高压型 F.大功率型 G.高精度型（1）作低频放大器，应选用[填空1]。（2）作宽频带放大器，应选用[填空2]。（3）作幅值为1μV以下微弱信号的量测放大器，应选用[填空3]。（4）作内阻为100kΩ信号源的放大器，应选用[填空4]。（5）负载需5A电流驱动的放大器，应选用[填空5]。（6）要求输出电压幅值为±80的放大器，应选用[填空6]。（7）宇航仪器中所用的放大器，应选用[填空7]。",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 248,
+    "exer_name": "1、已知几个集成运放的参数如上表所示，试分别说明它们各属于哪种类型的运放：A1为[填空1]，A2为[填空2]，A3为[填空3]，A4为[填空4]。A．通用型B．高阻型C． 高速型D． 高精度型",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 249,
+    "exer_name": "2、恒流源式差分放大电路如下图所示。各晶体管参数均相同，β＝100，rbe＝1kΩ，UBE＝0.7V，设VCC＝12V，VEE＝6V， Rb1＝Rb2＝Rb＝51Ω，Rc1＝Rc2＝Rc＝10kΩ，R1＝5.3kΩ，调零电位器Rw＝100Ω且滑动端处于中点。（1）试判断晶体管VT1、VT2、VT3、VT4相应的工作状态：VT1[填空1]，VT2[填空2]，VT3[填空3]，.VT4[填空4]；A．截止B．放大C． 饱和（2）静态时，VT1和VT2的发射极电流为[填空5]mA；A．2B．1C． 0.5（3）电路的输入电阻约为[填空6]kΩ。A．1B．2C． 6D． 12（4）空载且Rw＝0时，电路的差模放大倍数为[填空7]，共模放大倍数为[填空8]。A．-1000B．-500C． 0D． 500E． 1000",
+    "knowledge_code": [
+      37,
+      14
+    ],
+    "topic": "集成运放电路,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 250,
+    "exer_name": "设下图所示电路中的VT1与VT2，VT3和VT4的特性分别相同。（1）电路中VT3、VT4所组成的电路为[填空1]，其作用为[填空2]。（2）差模电压放大倍数Aud的表达式为[填空3]。A．gmRLB．−gmRLC． gmD． −gm",
+    "knowledge_code": [
+      37,
+      14
+    ],
+    "topic": "集成运放电路,差分放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 251,
+    "exer_name": "4、电路如下图所示，所有晶体管的β相同，饱和管压降|UCES|＝1V，VCC＝15V。（1）构成输出级的晶体管是[填空1]。A. T5、T6 B. T7、T8 C. T9、T10（2）消除交越失真的电路是[填空2]。A. T5、T6 B. D1、D2 C. T7、T8（3）电路的最大不失真输出电压峰值约为[填空3]V。A. 14 B. 15 C. 28 D. 30（4）T7管的基极动态电流是iB7，则输出动态电流约为[填空4]。A. βiB7 B. β2iB7 C. β3iB7 D. β4iB7",
+    "knowledge_code": [
+      37
+    ],
+    "topic": "集成运放电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 252,
+    "exer_name": "某放大电路及其幅频特性如上图所示。当增大耦合电容C后， fL将减小，\ntrue false",
+    "knowledge_code": [
+      28,
+      40
+    ],
+    "topic": "耦合电容,频率响应",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 253,
+    "exer_name": "接1题，fH将增大\ntrue false",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 254,
+    "exer_name": "接1题，当换用极间电容小的晶体管后，fL将增大\ntrue false",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 255,
+    "exer_name": "接1题，fH将减小。\ntrue false",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 256,
+    "exer_name": "（2）放大电路中的耦合电容对信号构成了高通电路，\ntrue false",
+    "knowledge_code": [
+      28,
+      40
+    ],
+    "topic": "耦合电容,频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 257,
+    "exer_name": "接5题，晶体管的极间电容对信号构成了低通电路。\ntrue false",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 258,
+    "exer_name": "（1）已知上图（a）所示电路的幅频响应特性如图（b）所示。从括号中选择正确答案，用A、B、C填空。影响fL大小的因素有____，\nA: 晶体管极间电容 B: 耦合电容 C: 输入电阻 D: 输出电阻",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 259,
+    "exer_name": "接7题，影响fH大小的因素有____。\nA: 晶体管极间电容 B: 耦合电容 C: 输入电阻 D: 输出电阻",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 260,
+    "exer_name": "为了改善阻容耦合放大电路的高频响应特性可通过下列措施实现___ _____。\nA: 改用特征频率fT高的晶体管 B: 增大耦合电容的容量 C: 改进布线工艺，减小线路分布电容",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 261,
+    "exer_name": "单管共源放大电路的上限截止频率由耦合电容及电容所在回路的电阻共同决定；\ntrue false",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 262,
+    "exer_name": "（1）下限截止频率由耦合电容及电容所在回路的电阻共同决定。\ntrue false",
+    "knowledge_code": [
+      28,
+      40
+    ],
+    "topic": "耦合电容,频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 263,
+    "exer_name": "接上题，下限截止频率由耦合电容及电容所在回路的电阻共同决定。\ntrue false",
+    "knowledge_code": [
+      28,
+      40
+    ],
+    "topic": "耦合电容,频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 264,
+    "exer_name": "（2）单管共源放大电路的频率响应与其静态工作点无关。\ntrue false",
+    "knowledge_code": [
+      40,
+      39
+    ],
+    "topic": "频率响应,静态工作点",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 265,
+    "exer_name": "电路如上图所示，影响其 fH的参数有[填空1]、影响其fL的参数有[填空2]。A．C1B．C2C． CsD．CgsE．CdsF． CgdG． RgH． RdI． RL",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 266,
+    "exer_name": "（2）混合$pi$模型中忽略基区体电阻是由于其数值较小。\nA: Yes B: No",
+    "knowledge_code": [
+      40
+    ],
+    "topic": "频率响应",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 267,
+    "exer_name": "（3）混合$pi$模型中的${C_pi }$数值反映了晶体管的高频特性，其数值大小和放大电路的静态工作点无关。\nA: Yes B: No",
+    "knowledge_code": [
+      16
+    ],
+    "topic": "晶体管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 268,
+    "exer_name": "在上图所示放大电路中，C1=C2。当增大电容C1，则中频电压放大倍数∣∣A˙um∣∣[填空1]，下限截止频率fL[填空2]，上限截止频率fH [填空3]；当增大电阻Rc，则∣∣A˙um∣∣[填空4]，fL[填空5]，fH[填空6]；当换用β相同、fT更高的晶体管，则 [填空7]，fL [填空8]，fH [填空9]。A．增大B．减小C． 不变",
+    "knowledge_code": [
+      15,
+      16
+    ],
+    "topic": "放大电路,晶体管",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 269,
+    "exer_name": "晶体管电流放大倍数的频率响应 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）晶体管电流放大倍数的频率响应是在$U_{rm {CE}}$为任意值时求得的。\nA: Yes B: No",
+    "knowledge_code": [
+      16
+    ],
+    "topic": "晶体管",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 270,
+    "exer_name": "（2）晶体管电流放大倍数幅值在高频时会下降，\nA: Yes B: No",
+    "knowledge_code": [
+      16
+    ],
+    "topic": "晶体管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 271,
+    "exer_name": "产生超前相移。\nA: Yes B: No",
+    "knowledge_code": [
+      16
+    ],
+    "topic": "晶体管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 272,
+    "exer_name": "（3）${C_pi }$与${f_beta }$有关。\nA: Yes B: No",
+    "knowledge_code": [
+      40,
+      16
+    ],
+    "topic": "频率响应,晶体管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 273,
+    "exer_name": "fT近似等于_____。\nA: fβ B: fα C: β0fβ D: β0fα",
+    "knowledge_code": [
+      16
+    ],
+    "topic": "晶体管",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 274,
+    "exer_name": "单管共射放大电路的中频段 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）求解中频段交流等效电路时，耦合电容和极间电容均视为开路。\nA: Yes B: No",
+    "knowledge_code": [
+      28,
+      15,
+      3
+    ],
+    "topic": "耦合电容,放大电路,交流等效电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 275,
+    "exer_name": "单管共射放大电路低频段的频率响应 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）求解低频交流等效电路时，耦合电容均视为短路。\nA: Yes B: No",
+    "knowledge_code": [
+      28,
+      3,
+      15
+    ],
+    "topic": "耦合电容,交流等效电路,放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 276,
+    "exer_name": "（2）求解低频段交流等效电路时，极间电容均视为开路。\nA: Yes B: No",
+    "knowledge_code": [
+      15,
+      3
+    ],
+    "topic": "放大电路,交流等效电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 277,
+    "exer_name": "对于单管共射放大电路，当信号频率等于放大电路的fL时，放大倍数的值约下降到中频时的_____；\nA: 0.5倍 B: 0.7倍 C: 0.9倍",
+    "knowledge_code": [
+      6,
+      15
+    ],
+    "topic": "共射放大电路,放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 278,
+    "exer_name": "单管共射放大电路高频段的频率响应 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）求解高频段交流等效电路时，耦合电容均视为短路。\nA: Yes B: No",
+    "knowledge_code": [
+      28,
+      3,
+      15
+    ],
+    "topic": "耦合电容,交流等效电路,放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 279,
+    "exer_name": "（2）求解高频段交流等效电路时，极间电容均视为开路。\nA: Yes B: No",
+    "knowledge_code": [
+      15,
+      3
+    ],
+    "topic": "放大电路,交流等效电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 280,
+    "exer_name": "对于单管共射放大电路，当信号频率等于放大电路的fH时，放大倍数的值约下降到中频时的_____；\nA: 0.5倍 B: 0.7倍 C: 0.9倍",
+    "knowledge_code": [
+      6,
+      15
+    ],
+    "topic": "共射放大电路,放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 281,
+    "exer_name": "单管共射放大电路的波特图及带宽增益积（1）与共射放大电路相比，共基放大电路的带宽较大。\nA: Yes B: No",
+    "knowledge_code": [
+      15,
+      5
+    ],
+    "topic": "放大电路,共基电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 282,
+    "exer_name": "（2）单管共射放大电路电压放大倍数的下限截止频率由晶体管结电容及电容所在回路的电阻共同决定；\nA: Yes B: No",
+    "knowledge_code": [
+      6,
+      15
+    ],
+    "topic": "共射放大电路,放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 283,
+    "exer_name": "多级放大电路的频率响应判断下列说法是否正确，对者选“YES”错者选“NO”。（1）多级放大电路的通频带比组成它的各个单管放大电路的通频带宽。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 284,
+    "exer_name": "（2）多级放大电路在高频时产生的附加相移比组成它的各级单管放大电路在相同频率下产生的附加相移的数值大。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 285,
+    "exer_name": "（3）阻容耦合多级放大电路在低频时产生的附加相移比组成它的各级单管放大电路在相同频率下产生的附加相移的数值小。\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 286,
+    "exer_name": "（4）阻容耦合多级放大电路，若其中某一级放大电路的下限频率$f_{rm L}$远高于其它各级放大电路的下限频率，则可认为整个电路的下限频率就是$f_{rm L}$；\nA: Yes B: No",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 287,
+    "exer_name": "（1）多级放大电路放大倍数的波特图是_____。\nA: 各级波特图的叠加 B: 各级波特图的乘积 C: 各级波特图中通频带最窄者",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 288,
+    "exer_name": "（3）直接耦合式多级放大电路与阻容耦合式多级放大电路相比，低频响应_____。\nA: 差 B: 好 C: 差不多",
+    "knowledge_code": [
+      13
+    ],
+    "topic": "多级放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 289,
+    "exer_name": "接1题，（2）当式Rs减小时，fL将[填空1]；当带上负载后，fL将[填空2]。当Rs为零时，fH将[填空3]；当Rb减小时，gm将[填空4]，将[填空5]",
+    "knowledge_code": [
+      15,
+      21
+    ],
+    "topic": "放大电路,电子科学与技术",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 290,
+    "exer_name": "已知某电路的波特图如下图所示。则A˙u的表达式为[填空1]。",
+    "knowledge_code": [
+      19,
+      15
+    ],
+    "topic": "电压放大倍数,放大电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 291,
+    "exer_name": "（1）放大电路中的反馈量是指_____。\nA: 反馈网络从放大电路输出回路中取出的信号 B: 反馈网络的输出量 C: 反馈网络的输出量与输入量之比",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 292,
+    "exer_name": "（2）反馈放大电路方框图中的净输入量是指_____。\nA: 基本放大电路的输入量 B: 反馈网络的输出量 C: 反馈网络的输入量",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 293,
+    "exer_name": "正反馈与负反馈、直流反馈和交流反馈、局部反馈和级间反馈判断下列说法是否正确，对者选“YES”错者选“NO”。（1）在输入量不变的情况下，若引入反馈后净输入量减小，则为负反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 294,
+    "exer_name": "（4）放大电路中为了稳定放大倍数应引入直流反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 295,
+    "exer_name": "（1）在放大电路中为了稳定放大倍数应引入[填空1]。（多项选择）",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 296,
+    "exer_name": "（2）在放大电路中为了稳定静态工作点应引入[填空1]。（多项选择）A．直流反馈B．交流反馈C．正反馈D．负反馈（2）在放大电路中为了稳定静态工作点应引入[填空2]。（多项选择）A．直流反馈B．交流反馈C．正反馈D．负反馈（3）在输入量不变的情况下，若引入反馈后[填空3]，则说明引入的反馈是负反馈。A．输入电阻增大B．输出量增大C．净输入量增大D．净输入量减小（4）直流负反馈是指[填空4]。A．直接耦合放大电路中所引入的负反馈B．只有放大直流信号时才有的负反馈C．在直流通路中的负反馈（5）交流负反馈是指[填空5]。A．阻容耦合放大电路中所引入的负反馈B．只有放大交流信号时才有的负反馈C．在交流通路中的负反馈",
+    "knowledge_code": [
+      9,
+      10,
+      39
+    ],
+    "topic": "反馈,反馈放大电路,静态工作点",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 297,
+    "exer_name": "交流负反馈的四种组态 判断下列说法是否正确，对者选“YES”错者选“NO”。（1）既然电压负反馈稳定输出电压，当然也就稳定了输出电流。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 298,
+    "exer_name": "（3）将输出电流的一部分或全部引回到输入回路来影响净输入量的为电流反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 299,
+    "exer_name": "(4)为了稳定输出电压，应引入电流反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 300,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）若引入反馈后净输入量被减小，则为负反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 301,
+    "exer_name": "（4）若净输入量等于输入量与反馈量之差，则引入的反馈为负反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 302,
+    "exer_name": "（2）令输出电压为0，若反馈量不为0，则为电压反馈。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 303,
+    "exer_name": "放大电路中，引入[填空1]可以稳定输出电流，引入[填空2]可以稳定输出电压。A．电压负反馈B．电流负反馈C． 串联负反馈D． 并联负反馈",
+    "knowledge_code": [
+      9,
+      20,
+      23
+    ],
+    "topic": "反馈,电压负反馈,电流负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 304,
+    "exer_name": "（3）在分立元件电流负反馈放大电路中，反馈量常取自于输出级放大管的集电极（漏极）电流或发射极（源极）电流，而不是负载上的电流。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 305,
+    "exer_name": "（4）在分立元件放大电路中，电流负反馈一定稳定负载上的电流。\nA: Yes B: No",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 306,
+    "exer_name": "判断下列分立元件两级反馈放大电路的输出信号极性与输入信号极性相同的电路有[填空1]。A．共射-共集放大电路B．共基-共射放大电路C． 共基-共集放大电路D．共源-共射放大电路E．共漏-共源放大电路",
+    "knowledge_code": [
+      9,
+      10
+    ],
+    "topic": "反馈,反馈放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 307,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。（1）电压串联负反馈放大电路可实现电压控制电压的功能。\nA: Yes B: No",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 308,
+    "exer_name": "（2）电流并联负反馈放大电路可实现电流控制电压的功能。\nA: Yes B: No",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 309,
+    "exer_name": "（1）欲得到电流－电压转换电路，应在放大电路中引入[填空1]；欲得到电压－电流转换电路，应在放大电路中引入[填空2]；欲实现电压放大，应在放大电路中引入[填空3]；欲实现电流放大，应在放大电路中引入[填空4]。A．电压串联负反馈B．电压并联负反馈C． 电流串联负反馈D． 电流并联负反馈（2）电压并联负反馈放大倍数的量纲是[填空5]，电流串联负反馈放大倍数的量纲是[填空6]。A．电阻B．电导C． 电容D． 电感（3）引入负反馈后，放大倍数A˙f[填空7]。",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 310,
+    "exer_name": "判断下列说法是否正确，对者选“YES”错者选“NO”。 （1）当电路引入深度负反馈后，电压放大倍数即为 ${dot A}_{rm f} approx frac{1}{dot F}$。\nA: Yes B: No",
+    "knowledge_code": [
+      19,
+      9
+    ],
+    "topic": "电压放大倍数,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 311,
+    "exer_name": "（2）电压串联负反馈放大电路能够稳定输出电压，所以其电压放大倍数的表达式与负载电阻无关。\nA: Yes B: No",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 312,
+    "exer_name": "（3）电流负反馈放大电路电压放大倍数的表达式与负载电阻成线性关系，说明输出电流几乎为常量。\nA: Yes B: No",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 313,
+    "exer_name": "（3）图中电路[填空1]引入了交流电压负反馈，电路[填空2]引入了交流电流负反馈；电路[填空3]引入了串联负反馈，电路[填空4]引入了并联负反馈。",
+    "knowledge_code": [
+      9,
+      20,
+      23
+    ],
+    "topic": "反馈,电压负反馈,电流负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 314,
+    "exer_name": "（1）下图中电路[填空1]引入了交流电压负反馈，电路[填空2]引入了交流电流负反馈；电路[填空3]引入了串联负反馈，电路[填空4]引入了并联负反馈。",
+    "knowledge_code": [
+      9,
+      20,
+      23
+    ],
+    "topic": "反馈,电压负反馈,电流负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 315,
+    "exer_name": "理想运放工作在线性区的电路特征之一是引入了负反馈。\ntrue false",
+    "knowledge_code": [
+      18
+    ],
+    "topic": "理想运放",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 316,
+    "exer_name": "理想运放工作在线性区的特点是“虚短、虚断”。\ntrue false",
+    "knowledge_code": [
+      18
+    ],
+    "topic": "理想运放",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 317,
+    "exer_name": "理想运放的开环差模电压放大倍数为无穷。\ntrue false",
+    "knowledge_code": [
+      18
+    ],
+    "topic": "理想运放",
+    "cognitive_dimension": 1
+  },
+  {
+    "exer_id": 318,
+    "exer_name": "电路如下图所示，已知集成运放为理想运放，最大输出电压幅值为±14V。（1）电路引入了[填空1]（填入反馈组态）交流负反馈。A．电压串联B．电压并联C． 电流串联D． 电流并联（2）电路的电压放大倍数=[填空2]设 uI＝1V，则uO≈[填空3]V；若R1开路，则uO变为[填空4]V；若R1短路，则uO变为[填空5]V；若R2开路，则uO变为[填空6]V；若R2短路，则uO变为[填空7]V。A．1B．10C． 11D． 14",
+    "knowledge_code": [
+      18,
+      19,
+      32
+    ],
+    "topic": "理想运放,电压放大倍数,负反馈电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 319,
+    "exer_name": "负反馈放大电路的放大倍数与组成它的基本放大电路的放大倍数量纲相同。\ntrue false",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 320,
+    "exer_name": "可以认为由集成运放构成的负反馈放大电路都引入了深度负反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 321,
+    "exer_name": "由集成运放组成的反馈放大电路如上图所示。ui不变的情况下，当集成运放的反馈电阻Rf减小时，则反馈系数[填空1],反馈电压uf[填空2]，输出电压uo[填空3]。A．增大B．减小C． 基本不变",
+    "knowledge_code": [
+      9
+    ],
+    "topic": "反馈",
+    "cognitive_dimension": 4
+  },
+  {
+    "exer_id": 322,
+    "exer_name": "若放大电路引入负反馈，则负载电阻变化时，输出电压基本不变。\ntrue false",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 323,
+    "exer_name": "在负反馈放大电路中，基本放大电路的放大倍数越大，反馈放大电路的放大倍数就越稳定。\ntrue false",
+    "knowledge_code": [
+      31,
+      9
+    ],
+    "topic": "负反馈放大电路,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 324,
+    "exer_name": "既然电压负反馈可以稳定输出电压，则必然稳定负载电流。\ntrue false",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 325,
+    "exer_name": "（1）为了改变输入电阻和输出电阻，应引入[填空1]。A．直流负反馈B．交流负反馈（2）电路如下图所示，分析各电路因引入交流负反馈使输入电阻和输出电阻产生的变化是：1）电路(a)的输入电阻[填空2]，输出电阻[填空3]。2）电路(b)的输入电阻[填空4]，输出电阻[填空5]。3）电路(c)的输入电阻[填空6]，输出电阻[填空7]。4）电路(d)的输入电阻[填空8]，输出电阻[填空9]。A．增大B．减小（3）电路引入反馈后，以下说法正确的有：[填空10]。A．负反馈增大Ri，正反馈减小Ri；B．串联反馈增大Ri，并联反馈减小Ri；C． 并联负反馈增大Ri，并联正反馈减小Ri；D． 串联负反馈增大Ri，并联负反馈减小Ri。",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 326,
+    "exer_name": "放大电路引入负反馈展宽通频带是以牺牲放大倍数为代价的。\ntrue false",
+    "knowledge_code": [
+      9,
+      15
+    ],
+    "topic": "反馈,放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 327,
+    "exer_name": "一个放大电路只要接成负反馈，就一定能改善性能。\ntrue false",
+    "knowledge_code": [
+      9,
+      15,
+      30
+    ],
+    "topic": "反馈,放大电路,负反馈",
+    "cognitive_dimension": 5
+  },
+  {
+    "exer_id": 328,
+    "exer_name": "为了使负载变化的一定范围内输出电压基本不变，则应引入电压负反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 329,
+    "exer_name": "为了使放大电路从信号源获取尽可能大的输入电流，则应引入电流负反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 330,
+    "exer_name": "为了使负载变化的一定范围内输出电流基本不变，则应引入电流负反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 331,
+    "exer_name": "为了使放大电路从信号源获取尽可能大的输入电压，则应引入电压负反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 332,
+    "exer_name": "（1）在放大电路中，为了稳定静态工作点，可以引入[填空1]；若要稳定放大倍数，应引入[填空2]；如要改变输入输出电阻，可以引入[填空3]；为了抑制温漂，可以引入[填空4]。A．直流负反馈B．交流负反馈（2）交流负反馈有四种组态：A．电压串联负反馈B．电压并联负反馈C．电流串联负反馈D．电流并联负反馈1）欲得到电流－电压转换电路，应在放大电路中引入[填空5]；2）欲将电压信号转换成与之成比例的电流信号，应在放大电路中引入[填空6]；3）欲减小电路从信号源索取的电流，增大带负载能力，应在放大电路中引入[填空7]；4）欲从信号源获得更大的电流，并稳定输出电流，应在放大电路中引入[填空8]。（3）选择合适答案填入空内。A．电压B．电流C．串联D．并联1）为了增大放大电路的输入电阻，应引入[填空9]负反馈；2）为了减小放大电路的输入电阻，应引入[填空10]负反馈；3）为了增大放大电路的输出电阻，应引入[填空11]负反馈；4）为了减小放大电路的输出电阻，应引入[填空12]负反馈。",
+    "knowledge_code": [
+      9,
+      32
+    ],
+    "topic": "反馈,负反馈电路",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 333,
+    "exer_name": "既然有的负反馈放大电路能够产生自激振荡，那就可以用它们作信号源。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 334,
+    "exer_name": "负反馈放大电路产生自激振荡主要是外部有干扰。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 335,
+    "exer_name": "只有同时满足相位平衡条件和起振条件，电路才会产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9
+    ],
+    "topic": "自激振荡,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 336,
+    "exer_name": "只要满足相位平衡条件，电路就会产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9
+    ],
+    "topic": "自激振荡,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 337,
+    "exer_name": "负反馈放大电路一定不会在中频段产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 338,
+    "exer_name": "负反馈放大电路产生自激振荡的原因，是由于电路中有电容、电感等元件。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 339,
+    "exer_name": "阻容耦合放大电路在引入负反馈后，只可能出现低频自激振荡，不可能出现高频自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9
+    ],
+    "topic": "自激振荡,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 340,
+    "exer_name": "直接耦合放大电路在引入负反馈后，只可能出现高频自激振荡，不可能出现低频自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9,
+      25
+    ],
+    "topic": "自激振荡,反馈,直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 341,
+    "exer_name": "直接耦合放大电路的级数越多，引入负反馈后，越容易产生高频振荡。\ntrue false",
+    "knowledge_code": [
+      9,
+      25
+    ],
+    "topic": "反馈,直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 342,
+    "exer_name": "负反馈放大电路的反馈系数 F˙越大，越容易引起自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9
+    ],
+    "topic": "自激振荡,反馈",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 343,
+    "exer_name": "共集放大电路不容易产生自激振荡是因为其电压放大倍数约为1。\ntrue false",
+    "knowledge_code": [
+      29,
+      9,
+      8
+    ],
+    "topic": "自激振荡,反馈,共集放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 344,
+    "exer_name": "直接耦合放大电路在引入负反馈后不可能产生低频自激振荡，只可能产生高频自激振荡。\ntrue false",
+    "knowledge_code": [
+      29,
+      9,
+      25
+    ],
+    "topic": "自激振荡,反馈,直接耦合放大电路",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 345,
+    "exer_name": "某负反馈放大电路A˙F˙的波特图如下图所示，该电路一定会产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 346,
+    "exer_name": "集成运放组成负反馈放大电路容易产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 347,
+    "exer_name": "（1）单管共射放大电路若通过电阻引入负反馈，则[填空1]；两级共射放大电路若通过电阻引入负反馈，则[填空2]；三级共射放大电路若通过电阻引入负反馈，则[填空3]。A．一定会产生高频自激振荡B．有可能产生高频自激振荡C． 一定不会产生高频自激振荡（2）已知fc是使负反馈放大电路的环路增益下降到0dB时的频率，fo是使负反馈放大电路φA+φF=(2n+1)π的频率。当[填空4]时，电路会产生自激振荡；而当[填空5]时，电路不会产生自激振荡。A．fo小于fcB．fo大于fc",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 348,
+    "exer_name": "当某个负反馈放大电路产生自激振荡时，通过简单滞后补偿可以消除自激振荡；\ntrue false",
+    "knowledge_code": [
+      9,
+      29
+    ],
+    "topic": "反馈,自激振荡",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 349,
+    "exer_name": "消除负反馈放大电路产生的自激振荡时，应使对带宽的影响尽可能小，\ntrue false",
+    "knowledge_code": [
+      31,
+      9,
+      29
+    ],
+    "topic": "负反馈放大电路,反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 350,
+    "exer_name": "若用已有电容采用简单滞后补偿无法消除自激振荡，则可考虑采用密勒补偿。\ntrue false",
+    "knowledge_code": [
+      9,
+      29
+    ],
+    "topic": "反馈,自激振荡",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 351,
+    "exer_name": "(2)集成运放引入了正反馈后，其输入端就一定不再满足“虚短”“虚断”条件；\ntrue false",
+    "knowledge_code": [
+      9,
+      35
+    ],
+    "topic": "反馈,集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 352,
+    "exer_name": "接4题，集成运放将一定工作在非线性区。\ntrue false",
+    "knowledge_code": [
+      9,
+      35
+    ],
+    "topic": "反馈,集成运放",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 353,
+    "exer_name": "(3)一个放大电路只要引入正反馈，就一定会产生自激振荡。\ntrue false",
+    "knowledge_code": [
+      9,
+      29
+    ],
+    "topic": "反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 354,
+    "exer_name": "(4)负反馈放大电路产生自激振荡的原因，是电路在某一段频率时变成了正反馈。\ntrue false",
+    "knowledge_code": [
+      9,
+      29
+    ],
+    "topic": "反馈,自激振荡",
+    "cognitive_dimension": 2
+  },
+  {
+    "exer_id": 355,
+    "exer_name": "（1）电路如下图所示，已知集成运放为理想运放，计算电压放大倍数表达式为Auf=_____。\nA B C D",
+    "knowledge_code": [
+      19,
+      9,
+      18
+    ],
+    "topic": "电压放大倍数,反馈,理想运放",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 356,
+    "exer_name": "电路如图所示，已知集成运放为理想运放，计算电压放大倍数表达式为Auf= _____。\nA B C D",
+    "knowledge_code": [
+      19,
+      9,
+      18
+    ],
+    "topic": "电压放大倍数,反馈,理想运放",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 357,
+    "exer_name": "(3) 当负载电阻需要恒压驱动时，应选用_____。\nA: 电压负反馈 B: 电流负反馈 C: 串联负反馈 D: 并联负反馈",
+    "knowledge_code": [
+      9,
+      20
+    ],
+    "topic": "反馈,电压负反馈",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 358,
+    "exer_name": "(4) 当负载电阻需要恒流驱动时，应选用_____。\nA: 电压负反馈 B: 电流负反馈 C: 串联负反馈 D: 并联负反馈",
+    "knowledge_code": [
+      9,
+      23
+    ],
+    "topic": "反馈,电流负反馈",
+    "cognitive_dimension": 3
+  },
+  {
+    "exer_id": 359,
+    "exer_name": "由集成运放A1、A2等元器件组成的放大电路如下图所示。设A1、A2均为理想运放，输出电压最大幅值为±14V；输入信号uI为0.1V。选择正确答案填空。电路正常工作时，输出电压uo为[填空1]V；电阻R2断路后，输出电压uo为[填空2]V；电阻R3断路后，输出电压uo为[填空3]V；电阻R4断路后，输出电压uo为[填空4]V；电阻R4短路后，输出电压uo为[填空5]V；电阻R5短路后，输出电压uo为[填空6]V；电阻R5断路后，输出电压uo为[填空7]V。A．0B．0.1C． 1D．1.1E．14F． -14",
+    "knowledge_code": [
+      18,
+      9
+    ],
+    "topic": "理想运放,反馈",
+    "cognitive_dimension": 3
+  }
+]

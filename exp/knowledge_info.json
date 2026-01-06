@@ -1,0 +1,162 @@
+[
+  {
+    "knowledge_id": 1,
+    "knowledge_name": "N沟道耗尽型"
+  },
+  {
+    "knowledge_id": 2,
+    "knowledge_name": "n沟道结型场效应管"
+  },
+  {
+    "knowledge_id": 3,
+    "knowledge_name": "交流等效电路"
+  },
+  {
+    "knowledge_id": 4,
+    "knowledge_name": "共基放大电路"
+  },
+  {
+    "knowledge_id": 5,
+    "knowledge_name": "共基电路"
+  },
+  {
+    "knowledge_id": 6,
+    "knowledge_name": "共射放大电路"
+  },
+  {
+    "knowledge_id": 7,
+    "knowledge_name": "共模抑制比"
+  },
+  {
+    "knowledge_id": 8,
+    "knowledge_name": "共集放大电路"
+  },
+  {
+    "knowledge_id": 9,
+    "knowledge_name": "反馈"
+  },
+  {
+    "knowledge_id": 10,
+    "knowledge_name": "反馈放大电路"
+  },
+  {
+    "knowledge_id": 11,
+    "knowledge_name": "图解法"
+  },
+  {
+    "knowledge_id": 12,
+    "knowledge_name": "增强型"
+  },
+  {
+    "knowledge_id": 13,
+    "knowledge_name": "多级放大电路"
+  },
+  {
+    "knowledge_id": 14,
+    "knowledge_name": "差分放大电路"
+  },
+  {
+    "knowledge_id": 15,
+    "knowledge_name": "放大电路"
+  },
+  {
+    "knowledge_id": 16,
+    "knowledge_name": "晶体管"
+  },
+  {
+    "knowledge_id": 17,
+    "knowledge_name": "晶体管特性"
+  },
+  {
+    "knowledge_id": 18,
+    "knowledge_name": "理想运放"
+  },
+  {
+    "knowledge_id": 19,
+    "knowledge_name": "电压放大倍数"
+  },
+  {
+    "knowledge_id": 20,
+    "knowledge_name": "电压负反馈"
+  },
+  {
+    "knowledge_id": 21,
+    "knowledge_name": "电子科学与技术"
+  },
+  {
+    "knowledge_id": 22,
+    "knowledge_name": "电流源电路"
+  },
+  {
+    "knowledge_id": 23,
+    "knowledge_name": "电流负反馈"
+  },
+  {
+    "knowledge_id": 24,
+    "knowledge_name": "电路基本接法"
+  },
+  {
+    "knowledge_id": 25,
+    "knowledge_name": "直接耦合放大电路"
+  },
+  {
+    "knowledge_id": 26,
+    "knowledge_name": "稳定电路"
+  },
+  {
+    "knowledge_id": 27,
+    "knowledge_name": "结型场效应管"
+  },
+  {
+    "knowledge_id": 28,
+    "knowledge_name": "耦合电容"
+  },
+  {
+    "knowledge_id": 29,
+    "knowledge_name": "自激振荡"
+  },
+  {
+    "knowledge_id": 30,
+    "knowledge_name": "负反馈"
+  },
+  {
+    "knowledge_id": 31,
+    "knowledge_name": "负反馈放大电路"
+  },
+  {
+    "knowledge_id": 32,
+    "knowledge_name": "负反馈电路"
+  },
+  {
+    "knowledge_id": 33,
+    "knowledge_name": "输入电阻"
+  },
+  {
+    "knowledge_id": 34,
+    "knowledge_name": "输出电阻"
+  },
+  {
+    "knowledge_id": 35,
+    "knowledge_name": "集成运放"
+  },
+  {
+    "knowledge_id": 36,
+    "knowledge_name": "集成运放原理"
+  },
+  {
+    "knowledge_id": 37,
+    "knowledge_name": "集成运放电路"
+  },
+  {
+    "knowledge_id": 38,
+    "knowledge_name": "零点漂移"
+  },
+  {
+    "knowledge_id": 39,
+    "knowledge_name": "静态工作点"
+  },
+  {
+    "knowledge_id": 40,
+    "knowledge_name": "频率响应"
+  }
+]
